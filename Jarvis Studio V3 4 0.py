@@ -1,14 +1,3 @@
-#!/usr/bin/env python3
-"""J.A.R.V.I.S. Studio v3.3.1 — Verified Single-File Offline-First Personal AI Assistant.
-
-Run locally:   python3 jarvis_studio_v3_3_1.py
-Self-test:     python3 jarvis_studio_v3_3_1.py --self-test
-Train/Verify:  python3 jarvis_studio_v3_3_1.py --train-verify
-Cloud deploy:  Set JARVIS_AUTH_TOKEN (fail-closed HTTP 503 if unset on cloud).
-QPython/Phone: Zero literal backticks; graceful sparse pure-Python fallback if NumPy unavailable.
-"""
-
-from __future__ import annotations
 
 import base64
 import importlib.abc
